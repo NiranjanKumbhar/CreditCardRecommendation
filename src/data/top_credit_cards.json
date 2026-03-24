@@ -1,0 +1,2351 @@
+[
+  {
+    "id": "the-platinum-card-from-american-express",
+    "name": "The Platinum Card from American Express",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Premium Travel",
+    "annual_fee": 895,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "flights_direct": 5,
+      "travel_portal": 5
+    },
+    "key_benefits": [
+      "Centurion Lounge + 1300+ Priority Pass lounges",
+      "$600 hotel credit",
+      "$300 digital entertainment credit",
+      "$209 CLEAR+",
+      "$200 airline fee credit",
+      "$200 Uber Cash",
+      "$100 Saks credit",
+      "Global Entry/TSA PreCheck",
+      "Hilton Gold + Marriott Gold status"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+    "welcome_bonus": "175000 Membership Rewards Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "chase-sapphire-reserve",
+    "name": "Chase Sapphire Reserve",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Premium Travel",
+    "annual_fee": 795,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 3,
+      "dining": 3
+    },
+    "key_benefits": [
+      "$300 annual travel credit",
+      "Priority Pass Select",
+      "Chase Sapphire Lounges",
+      "1:1 transfer to 14 partners",
+      "Trip cancellation/interruption insurance",
+      "Primary rental car coverage"
+    ],
+    "apply_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+    "welcome_bonus": "125000 Ultimate Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access"
+    ]
+  },
+  {
+    "id": "sapphire-reserve-for-business",
+    "name": "Sapphire Reserve for Business",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Premium Business Travel",
+    "annual_fee": 795,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 3,
+      "dining": 3
+    },
+    "key_benefits": [
+      "$300 travel credit",
+      "$400 ZipRecruiter",
+      "$200 Google Workspace",
+      "$120 DashPass",
+      "Priority Pass + Chase Sapphire Lounges",
+      "Free employee cards"
+    ],
+    "apply_url": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
+    "welcome_bonus": "125000 Ultimate Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access"
+    ]
+  },
+  {
+    "id": "citi-strata-elite-card",
+    "name": "Citi Strata Elite Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Premium Travel",
+    "annual_fee": 595,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 1.5,
+      "travel_portal": 10,
+      "flights_direct": 6,
+      "dining": 3
+    },
+    "key_benefits": [
+      "Annual hotel benefit",
+      "Priority Pass",
+      "Global Entry/TSA PreCheck",
+      "Transfer to 17+ partners"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-strata-elite",
+    "welcome_bonus": "75000 ThankYou Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "citi-aadvantage-executive-world-elite-mastercard",
+    "name": "Citi / AAdvantage Executive World Elite Mastercard",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Premium Airline",
+    "annual_fee": 595,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Admirals Club lounge membership (cardholder + 2 guests)",
+      "Free checked bags",
+      "25% in-flight savings",
+      "No FTF"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-elite-mastercard",
+    "welcome_bonus": "70000 AAdvantage Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "delta-skymiles-reserve-american-express-card",
+    "name": "Delta SkyMiles Reserve American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Premium Airline",
+    "annual_fee": 650,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Delta Sky Club access",
+      "Annual companion certificate",
+      "First checked bag free",
+      "Upgrade priority",
+      "15% award discount"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+    "welcome_bonus": "80000 SkyMiles",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "free_checked_bag",
+      "companion_pass"
+    ]
+  },
+  {
+    "id": "marriott-bonvoy-brilliant-american-express-card",
+    "name": "Marriott Bonvoy Brilliant American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Premium Hotel",
+    "annual_fee": 650,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "85K free night at renewal",
+      "$300 dining credit/yr",
+      "Platinum Elite status",
+      "25 Elite Night Credits",
+      "Priority Pass",
+      "Global Entry credit"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+    "welcome_bonus": "200000 Marriott Bonvoy Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "united-club-infinite-card",
+    "name": "United Club Infinite Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Premium Airline",
+    "annual_fee": 525,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 4,
+      "travel": 4
+    },
+    "key_benefits": [
+      "United Club lounge membership (+ 2 guests)",
+      "Free first + second checked bags",
+      "Premier Access travel services"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/united-club-infinite",
+    "welcome_bonus": "80000 United Miles",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "the-business-platinum-card-from-american-express",
+    "name": "The Business Platinum Card from American Express",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Premium Business Travel",
+    "annual_fee": 895,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "flights_direct": 5,
+      "travel_portal": 5
+    },
+    "key_benefits": [
+      "Centurion Lounge access",
+      "$400 Dell credit",
+      "$360 Indeed credit",
+      "$150 Adobe credit",
+      "$200 airline credit",
+      "35% points rebate on business class",
+      "Global Entry/TSA PreCheck"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/business-platinum/",
+    "welcome_bonus": "200000 Membership Rewards Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "hilton-honors-american-express-aspire-card",
+    "name": "Hilton Honors American Express Aspire Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Premium Hotel",
+    "annual_fee": 550,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 14,
+      "travel": 14
+    },
+    "key_benefits": [
+      "$400 Hilton Resort credits",
+      "$200 airline fee credits",
+      "$209 CLEAR+",
+      "Diamond Elite status",
+      "Free night reward annually"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-american-express-aspire-card/",
+    "welcome_bonus": "150000 Hilton Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "chase-sapphire-preferred-card",
+    "name": "Chase Sapphire Preferred Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 2,
+      "dining": 3,
+      "online_groceries": 3,
+      "streaming": 3
+    },
+    "key_benefits": [
+      "$50 annual hotel credit",
+      "10% anniversary bonus",
+      "Trip cancellation insurance",
+      "Primary rental car coverage",
+      "1:1 transfer to 14 partners"
+    ],
+    "apply_url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+    "welcome_bonus": "75000 Ultimate Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-venture-x-rewards-credit-card",
+    "name": "Capital One Venture X Rewards Credit Card",
+    "issuer": "Capital One",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 395,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 2,
+      "travel": 2
+    },
+    "key_benefits": [
+      "$300 annual travel credit",
+      "10000 anniversary bonus miles",
+      "Priority Pass + Capital One Lounges",
+      "Transfer to 15+ partners"
+    ],
+    "apply_url": "https://www.capitalone.com/credit-cards/venture-x/",
+    "welcome_bonus": "75000 Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access"
+    ]
+  },
+  {
+    "id": "capital-one-venture-rewards-credit-card",
+    "name": "Capital One Venture Rewards Credit Card",
+    "issuer": "Capital One",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 5
+    },
+    "key_benefits": [
+      "Global Entry/TSA PreCheck credit",
+      "Transfer to 15+ airline/hotel partners",
+      "No FTF"
+    ],
+    "apply_url": "https://www.capitalone.com/credit-cards/venture/",
+    "welcome_bonus": "75000 Miles + $250 travel credit",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "american-express-gold-card",
+    "name": "American Express Gold Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 325,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 4,
+      "groceries": 4,
+      "flights_direct": 3
+    },
+    "key_benefits": [
+      "$120 Uber Cash",
+      "$120 dining credits",
+      "$100 hotel credit",
+      "Transfer to 21 airline/hotel partners"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+    "welcome_bonus": "Up to 100000 Membership Rewards Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-venture-x-business",
+    "name": "Capital One Venture X Business",
+    "issuer": "Capital One",
+    "network": "Visa",
+    "category": "Mid-Tier Business Travel",
+    "annual_fee": 395,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 2,
+      "travel": 2
+    },
+    "key_benefits": [
+      "$300 travel credit",
+      "10000 anniversary miles",
+      "Priority Pass + Capital One Lounges",
+      "Free employee cards"
+    ],
+    "apply_url": "https://www.capitalone.com/small-business/credit-cards/venture-x/",
+    "welcome_bonus": "150000 Miles",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access"
+    ]
+  },
+  {
+    "id": "chase-ink-business-preferred-credit-card",
+    "name": "Chase Ink Business Preferred Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Business Travel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 3
+    },
+    "key_benefits": [
+      "Cell phone protection ($1000/claim)",
+      "Transfer to 14 partners",
+      "Primary rental coverage for business"
+    ],
+    "apply_url": "https://creditcards.chase.com/business-credit-cards/ink/preferred",
+    "welcome_bonus": "90000 Ultimate Rewards Points",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "citi-strata-premier-card",
+    "name": "Citi Strata Premier Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 3,
+      "groceries": 3,
+      "gas": 3,
+      "travel": 3
+    },
+    "key_benefits": [
+      "$100 annual hotel savings benefit",
+      "Transfer to 17+ partners",
+      "No FTF"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-strata-premier",
+    "welcome_bonus": "60000 ThankYou Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "bank-of-america-premium-rewards-credit-card",
+    "name": "Bank of America Premium Rewards Credit Card",
+    "issuer": "Bank of America",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5,
+      "dining": 2,
+      "travel": 2
+    },
+    "key_benefits": [
+      "$100 airline incidental credit",
+      "Global Entry/TSA PreCheck credit",
+      "Preferred Rewards boost up to 75%"
+    ],
+    "apply_url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+    "welcome_bonus": "60000 Points ($600 value)",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "u-s-bank-altitude-reserve-visa-infinite-card",
+    "name": "U.S. Bank Altitude Reserve Visa Infinite Card",
+    "issuer": "U.S. Bank",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 400,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 5
+    },
+    "key_benefits": [
+      "$325 annual travel/dining credit",
+      "Priority Pass",
+      "Real-Time Mobile Rewards",
+      "Global Entry/TSA PreCheck"
+    ],
+    "apply_url": "https://www.usbank.com/credit-cards/altitude-reserve-visa-infinite-credit-card.html",
+    "welcome_bonus": "50000 Points ($750 travel value)",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "delta-skymiles-platinum-american-express-card",
+    "name": "Delta SkyMiles Platinum American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 350,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Annual companion certificate",
+      "Free first checked bag",
+      "15% award discount",
+      "MQD waiver at $25K spend"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+    "welcome_bonus": "80000 SkyMiles",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "free_checked_bag",
+      "companion_pass"
+    ]
+  },
+  {
+    "id": "delta-skymiles-gold-american-express-card",
+    "name": "Delta SkyMiles Gold American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Entry Airline",
+    "annual_fee": 150,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Free first checked bag",
+      "Priority boarding",
+      "15% award discount",
+      "$100 Delta flight credit at $10K annual spend"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+    "welcome_bonus": "50000 SkyMiles",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "united-explorer-card",
+    "name": "United Explorer Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 2
+    },
+    "key_benefits": [
+      "Free first checked bag",
+      "Priority boarding",
+      "2 United Club one-time passes/yr",
+      "Global Entry/TSA PreCheck",
+      "25% inflight savings"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/explorer",
+    "welcome_bonus": "60000 United Miles",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "tsa_precheck",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "southwest-rapid-rewards-priority-credit-card",
+    "name": "Southwest Rapid Rewards Priority Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 149,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "7500 anniversary bonus points",
+      "$75 annual travel credit",
+      "4 upgraded boardings/yr",
+      "25% inflight savings",
+      "No FTF"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+    "welcome_bonus": "50000 Rapid Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "southwest-rapid-rewards-premier-credit-card",
+    "name": "Southwest Rapid Rewards Premier Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Entry Airline",
+    "annual_fee": 99,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "6000 anniversary bonus points",
+      "25% inflight savings",
+      "No FTF",
+      "Tier-qualifying points"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+    "welcome_bonus": "50000 Rapid Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "southwest-rapid-rewards-plus-credit-card",
+    "name": "Southwest Rapid Rewards Plus Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Entry Airline",
+    "annual_fee": 69,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "3000 anniversary bonus points",
+      "25% inflight savings",
+      "No foreign transaction fees on Southwest purchases"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+    "welcome_bonus": "50000 Rapid Rewards Points",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "alaska-airlines-visa-signature-credit-card",
+    "name": "Alaska Airlines Visa Signature Credit Card",
+    "issuer": "Bank of America",
+    "network": "Visa",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "gas": 3
+    },
+    "key_benefits": [
+      "Famous Companion Fare ($99+taxes/yr)",
+      "Free first checked bag (+ 6 companions)",
+      "10% discount on award travel"
+    ],
+    "apply_url": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
+    "welcome_bonus": "60000 Miles + Companion Fare",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "free_checked_bag",
+      "companion_pass"
+    ]
+  },
+  {
+    "id": "world-of-hyatt-credit-card",
+    "name": "World of Hyatt Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Hotel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 9
+    },
+    "key_benefits": [
+      "Free night at Cat 1-4 annually",
+      "5 Elite Night Credits/yr",
+      "Discoverist status",
+      "Path to Globalist status"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/hyatt",
+    "welcome_bonus": "Up to 60000 Hyatt Points",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "ihg-one-rewards-premier-credit-card",
+    "name": "IHG One Rewards Premier Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Hotel",
+    "annual_fee": 99,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 26,
+      "gas": 26
+    },
+    "key_benefits": [
+      "Annual free night (up to 40000 pts)",
+      "4th night free on awards",
+      "Platinum Elite status",
+      "Global Entry/TSA PreCheck",
+      "$50 United TravelBank"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/ihg/premier",
+    "welcome_bonus": "140000 IHG Points",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "tsa_precheck",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "marriott-bonvoy-boundless-credit-card",
+    "name": "Marriott Bonvoy Boundless Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Mid-Tier Hotel",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 6,
+      "groceries": 6,
+      "gas": 6
+    },
+    "key_benefits": [
+      "Annual free night (up to 35000 pts)",
+      "Silver Elite status",
+      "15 Elite Night Credits/yr",
+      "$10/mo Instacart credit"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/marriott/boundless",
+    "welcome_bonus": "Up to 4 Free Night Awards (each up to 50000 pts)",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "marriott-bonvoy-bevy-american-express-card",
+    "name": "Marriott Bonvoy Bevy American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Mid-Tier Hotel",
+    "annual_fee": 250,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Gold Elite status",
+      "15 Elite Night Credits/yr",
+      "1000 bonus pts with each qualifying stay",
+      "Annual 50K free night at $15K spend"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+    "welcome_bonus": "175000 Marriott Bonvoy Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "marriott-bonvoy-bold-credit-card",
+    "name": "Marriott Bonvoy Bold Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Entry Hotel",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "groceries": 3
+    },
+    "key_benefits": [
+      "Automatic Silver status",
+      "5 Elite Night Credits/yr",
+      "$10/mo Instacart credit",
+      "No annual fee hotel card"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/marriott/bold",
+    "welcome_bonus": "30000 Marriott Bonvoy Points",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "hilton-honors-american-express-surpass-card",
+    "name": "Hilton Honors American Express Surpass Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Mid-Tier Hotel",
+    "annual_fee": 150,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "groceries": 12,
+      "gas": 12
+    },
+    "key_benefits": [
+      "Gold Elite status",
+      "10 Priority Pass lounge visits/yr",
+      "Free night at $15K annual spend",
+      "No FTF"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-american-express-surpass-card/",
+    "welcome_bonus": "130000 Hilton Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "hilton-honors-american-express-card",
+    "name": "Hilton Honors American Express Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Entry Hotel",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "groceries": 7,
+      "gas": 7
+    },
+    "key_benefits": [
+      "Silver Elite status",
+      "No annual fee",
+      "No FTF",
+      "Amex Offers access"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+    "welcome_bonus": "100000 Hilton Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status"
+    ]
+  },
+  {
+    "id": "citi-aadvantage-platinum-select-world-elite-mastercard",
+    "name": "Citi / AAdvantage Platinum Select World Elite Mastercard",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 99,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "gas": 2
+    },
+    "key_benefits": [
+      "Free first checked bag",
+      "25% in-flight savings",
+      "Preferred boarding",
+      "Earn Loyalty Points for AAdvantage status"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-mastercard",
+    "welcome_bonus": "50000 AAdvantage Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "citi-aadvantage-globe-mastercard",
+    "name": "Citi / AAdvantage Globe Mastercard",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Mid-Tier Airline",
+    "annual_fee": 95,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Free first checked bag",
+      "25% inflight savings",
+      "Preferred boarding",
+      "Loyalty Points earning"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-globe-card",
+    "welcome_bonus": "60000 AAdvantage Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "united-gateway-credit-card",
+    "name": "United Gateway Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Entry Airline",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 2
+    },
+    "key_benefits": [
+      "25% inflight savings",
+      "No FTF",
+      "No annual fee airline card",
+      "Entry into United ecosystem"
+    ],
+    "apply_url": "https://creditcards.chase.com/travel-credit-cards/united/gateway",
+    "welcome_bonus": "30000 United Miles",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-ventureone-rewards-credit-card",
+    "name": "Capital One VentureOne Rewards Credit Card",
+    "issuer": "Capital One",
+    "network": "Visa",
+    "category": "Entry Travel",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.017,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 5
+    },
+    "key_benefits": [
+      "Transfer to 15+ travel partners",
+      "No FTF",
+      "No annual fee",
+      "0% intro APR on purchases and transfers"
+    ],
+    "apply_url": "https://www.capitalone.com/credit-cards/ventureone/",
+    "welcome_bonus": "40000 Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "wells-fargo-autograph-card",
+    "name": "Wells Fargo Autograph Card",
+    "issuer": "Wells Fargo",
+    "network": "Visa",
+    "category": "Entry Travel",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 3,
+      "dining": 3,
+      "gas": 3,
+      "transit": 3,
+      "streaming": 3
+    },
+    "key_benefits": [
+      "No annual fee",
+      "No FTF",
+      "Cell phone protection",
+      "Visa Signature benefits",
+      "0% intro APR on purchases"
+    ],
+    "apply_url": "https://creditcards.wellsfargo.com/autograph-visa-credit-card/",
+    "welcome_bonus": "20000 Points ($200 value)",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "bank-of-america-premium-rewards-elite-credit-card",
+    "name": "Bank of America Premium Rewards Elite Credit Card",
+    "issuer": "Bank of America",
+    "network": "Visa",
+    "category": "Mid-Tier Travel",
+    "annual_fee": 550,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5,
+      "dining": 2,
+      "travel": 2
+    },
+    "key_benefits": [
+      "$570 combined Airline Incidental/TSA PreCheck/Lifestyle credits",
+      "Airport lounge access",
+      "Preferred Rewards boost",
+      "Full-service concierge"
+    ],
+    "apply_url": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+    "welcome_bonus": "75000 Points ($750 value)",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf",
+      "lounge_access",
+      "tsa_precheck"
+    ]
+  },
+  {
+    "id": "wells-fargo-active-cash-card",
+    "name": "Wells Fargo Active Cash Card",
+    "issuer": "Wells Fargo",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Highest flat-rate cash back with no annual fee",
+      "Cell phone protection",
+      "$0 fraud liability",
+      "Visa Signature benefits"
+    ],
+    "apply_url": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "welcome_bonus": "$200 cash rewards bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "chase-freedom-unlimited",
+    "name": "Chase Freedom Unlimited",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5,
+      "dining": 3,
+      "drugstores": 3
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Pairs with CSP/CSR for higher value",
+      "Trip cancellation insurance",
+      "Purchase protection"
+    ],
+    "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "welcome_bonus": "$250 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "chase-freedom-flex",
+    "name": "Chase Freedom Flex",
+    "issuer": "Chase",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Cell phone protection",
+      "Extended warranty",
+      "Trip cancellation",
+      "Purchase protection",
+      "No annual fee"
+    ],
+    "apply_url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+    "welcome_bonus": "$200 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "citi-double-cash-card",
+    "name": "Citi Double Cash Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Best flat-rate no-AF card",
+      "Long BT intro period",
+      "Earn as ThankYou Points (transfer-eligible)",
+      "$0 annual fee"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+    "welcome_bonus": "$200 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "discover-it-cash-back",
+    "name": "Discover it Cash Back",
+    "issuer": "Discover",
+    "network": "Discover",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Cashback Match doubles first-year earnings",
+      "No annual fee",
+      "No FTF",
+      "Free FICO score",
+      "Freeze account instantly"
+    ],
+    "apply_url": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+    "welcome_bonus": "Cashback Match (all earned cb doubled at end of year 1)",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "blue-cash-preferred-card-from-american-express",
+    "name": "Blue Cash Preferred Card from American Express",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Cash Back",
+    "annual_fee": 95,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "groceries": 6,
+      "streaming": 6,
+      "gas": 3,
+      "transit": 3
+    },
+    "key_benefits": [
+      "Best grocery cash back card",
+      "$120 Disney Streaming credit",
+      "Car rental + purchase protections"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+    "welcome_bonus": "Up to $300 cash back",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "blue-cash-everyday-card-from-american-express",
+    "name": "Blue Cash Everyday Card from American Express",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "No annual fee",
+      "$84 Disney Streaming credit",
+      "$15/mo Home Chef credit",
+      "Car rental coverage",
+      "No FTF"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/",
+    "welcome_bonus": "$200 cash back",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-savor-cash-rewards-credit-card",
+    "name": "Capital One Savor Cash Rewards Credit Card",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 3,
+      "groceries": 3,
+      "streaming": 3,
+      "entertainment": 3
+    },
+    "key_benefits": [
+      "Best dining + grocery cash back with no AF",
+      "No FTF",
+      "Cashback Match-style unlimited earning",
+      "Entertainment access"
+    ],
+    "apply_url": "https://www.capitalone.com/credit-cards/savor-one-cash-rewards/",
+    "welcome_bonus": "$200 cash bonus",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-quicksilver-cash-rewards-credit-card",
+    "name": "Capital One Quicksilver Cash Rewards Credit Card",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "Simple flat-rate cash back",
+      "No annual fee",
+      "No FTF",
+      "Travel accident insurance",
+      "Extended warranty"
+    ],
+    "apply_url": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "welcome_bonus": "$200 cash bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "citi-custom-cash-card",
+    "name": "Citi Custom Cash Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Auto-adapts 5% to your highest-spend category each cycle",
+      "No annual fee",
+      "Categories include restaurants/groceries/gas/transit/drugstores/etc."
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-custom-cash-card",
+    "welcome_bonus": "$200 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "bank-of-america-customized-cash-rewards-credit-card",
+    "name": "Bank of America Customized Cash Rewards Credit Card",
+    "issuer": "Bank of America",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Choose your own 6%/3% category",
+      "Preferred Rewards boost (up to 75% more)",
+      "No annual fee"
+    ],
+    "apply_url": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+    "welcome_bonus": "$200 online cash rewards bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "bank-of-america-unlimited-cash-rewards-credit-card",
+    "name": "Bank of America Unlimited Cash Rewards Credit Card",
+    "issuer": "Bank of America",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "Simple unlimited cash back",
+      "Preferred Rewards boost",
+      "$0 annual fee",
+      "$0 fraud liability"
+    ],
+    "apply_url": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+    "welcome_bonus": "$200 online cash rewards bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "u-s-bank-smartly-visa-signature-card",
+    "name": "U.S. Bank Smartly Visa Signature Card",
+    "issuer": "U.S. Bank",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Best for existing U.S. Bank account holders",
+      "Tiered rewards",
+      "Real-Time Rewards",
+      "$0 annual fee"
+    ],
+    "apply_url": "https://www.usbank.com/credit-cards/smartly-visa-signature-credit-card.html",
+    "welcome_bonus": "$200 cash back",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "prime-visa",
+    "name": "Prime Visa",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Requires Amazon Prime membership",
+      "Best Amazon card for Prime members",
+      "No FTF",
+      "Travel insurance"
+    ],
+    "apply_url": "https://www.amazon.com/gp/cobrandcard/marketing.html?pr=con301",
+    "welcome_bonus": "$150 Amazon Gift Card",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "discover-it-miles",
+    "name": "Discover it Miles",
+    "issuer": "Discover",
+    "network": "Discover",
+    "category": "Travel",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "Miles Match doubles first year",
+      "No annual fee",
+      "No FTF",
+      "Redeem for any travel expense with no blackout dates"
+    ],
+    "apply_url": "https://www.discover.com/credit-cards/travel/",
+    "welcome_bonus": "Miles Match (all earned miles doubled at end of year 1)",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "u-s-bank-cash-visa-signature-card",
+    "name": "U.S. Bank Cash+ Visa Signature Card",
+    "issuer": "U.S. Bank",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Flexible category selection quarterly",
+      "Solid grocery/gas 2%",
+      "$0 annual fee",
+      "Real-Time Rewards"
+    ],
+    "apply_url": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+    "welcome_bonus": "$200 bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "citizens-summit-world-mastercard",
+    "name": "Citizens Summit World Mastercard",
+    "issuer": "Citizens Bank",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Best new card 2026",
+      "3% unlimited on dining/groceries no cap",
+      "0% intro BT",
+      "Balance transfer fee $10 or 5%"
+    ],
+    "apply_url": "https://www.citizensbank.com/credit-cards/summit-world-mastercard.aspx",
+    "welcome_bonus": "$300 cash back",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "american-express-business-gold-card",
+    "name": "American Express Business Gold Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Business Rewards",
+    "annual_fee": 375,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "dining": 4,
+      "groceries": 4,
+      "flights_direct": 3
+    },
+    "key_benefits": [
+      "Flexible 4X categories (6 eligible: airfare/gas/transit/restaurants/shipping/tech)",
+      "Cell phone protection",
+      "Transfer to 21 partners"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/business-gold/",
+    "welcome_bonus": "100000 Membership Rewards Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "the-blue-business-plus-credit-card-from-american-express",
+    "name": "The Blue Business Plus Credit Card from American Express",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Business Rewards",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Long 0% intro APR",
+      "Transfer to 21 partners",
+      "Business expense management tools"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-business-plus/",
+    "welcome_bonus": "15000 Membership Rewards Points",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-spark-cash-for-business",
+    "name": "Capital One Spark Cash for Business",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Business Cash Back",
+    "annual_fee": 95,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Unlimited 2% flat rate",
+      "High welcome bonus",
+      "Employee cards free",
+      "No FTF",
+      "Purchase coverage"
+    ],
+    "apply_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash/",
+    "welcome_bonus": "$1000 cash bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "excellent",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "capital-one-spark-cash-select-for-business",
+    "name": "Capital One Spark Cash Select for Business",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Free employee cards",
+      "No FTF",
+      "Expense management tools"
+    ],
+    "apply_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+    "welcome_bonus": "$750 cash bonus",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "chase-ink-business-unlimited-credit-card",
+    "name": "Chase Ink Business Unlimited Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Cell phone protection",
+      "Purchase protection",
+      "Transfer to Ultimate Rewards partners when paired with Ink Preferred"
+    ],
+    "apply_url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+    "welcome_bonus": "$750 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "chase-ink-business-cash-credit-card",
+    "name": "Chase Ink Business Cash Credit Card",
+    "issuer": "Chase",
+    "network": "Visa",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "No annual fee",
+      "High 5% on common business categories",
+      "Cell phone protection",
+      "Purchase protection"
+    ],
+    "apply_url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+    "welcome_bonus": "$750 cash back",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "bank-of-america-business-advantage-unlimited-cash-rewards-mastercard",
+    "name": "Bank of America Business Advantage Unlimited Cash Rewards Mastercard",
+    "issuer": "Bank of America",
+    "network": "Mastercard",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Preferred Rewards boost",
+      "Free employee cards",
+      "Expense management"
+    ],
+    "apply_url": "https://www.bankofamerica.com/small-business/credit-cards/products/business-advantage-unlimited-cash-rewards-mastercard/",
+    "welcome_bonus": "$300 online statement credit",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "bank-of-america-business-advantage-customized-cash-rewards-mastercard",
+    "name": "Bank of America Business Advantage Customized Cash Rewards Mastercard",
+    "issuer": "Bank of America",
+    "network": "Mastercard",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Choose your own 3% category",
+      "Preferred Rewards boost",
+      "No annual fee",
+      "Free employee cards"
+    ],
+    "apply_url": "https://www.bankofamerica.com/small-business/credit-cards/products/business-advantage-customized-cash-rewards-mastercard/",
+    "welcome_bonus": "$300 online statement credit",
+    "link_status": "✗ 404 Error",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "citi-aadvantage-business-world-elite-mastercard",
+    "name": "Citi / AAdvantage Business World Elite Mastercard",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Business Airline",
+    "annual_fee": 99,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "gas": 2
+    },
+    "key_benefits": [
+      "First checked bag free",
+      "25% inflight savings",
+      "Earn Loyalty Points for AAdvantage status",
+      "Purchase protection"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-aadvantage-business-card",
+    "welcome_bonus": "65000 AAdvantage Miles",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "hotel_status",
+      "free_checked_bag"
+    ]
+  },
+  {
+    "id": "american-express-blue-business-cash-card",
+    "name": "American Express Blue Business Cash Card",
+    "issuer": "American Express",
+    "network": "Amex",
+    "category": "Business Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "No annual fee",
+      "Long 0% intro APR",
+      "Business expense management tools",
+      "$50 Dell statement credit"
+    ],
+    "apply_url": "https://www.americanexpress.com/us/credit-cards/card/blue-business-cash/",
+    "welcome_bonus": "$250 statement credit",
+    "link_status": "⚠ Error 403",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "wells-fargo-reflect-card",
+    "name": "Wells Fargo Reflect Card",
+    "issuer": "Wells Fargo",
+    "network": "Visa",
+    "category": "Balance Transfer",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Longest 0% intro period (21 months)",
+      "Below-average ongoing APR",
+      "Cell phone protection",
+      "$0 annual fee"
+    ],
+    "apply_url": "https://creditcards.wellsfargo.com/reflect-visa-credit-card/",
+    "welcome_bonus": "",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf",
+      "cell_phone_protection"
+    ]
+  },
+  {
+    "id": "citi-simplicity-card",
+    "name": "Citi Simplicity Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Balance Transfer",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "21 months BT intro period",
+      "No late fees ever",
+      "No penalty APR",
+      "$0 annual fee",
+      "Balance transfer fee 3% (first 4 months) then 5%"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-simplicity-credit-card",
+    "welcome_bonus": "",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "citi-diamond-preferred-card",
+    "name": "Citi Diamond Preferred Card",
+    "issuer": "Citi",
+    "network": "Mastercard",
+    "category": "Balance Transfer",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "21 months BT intro",
+      "$0 annual fee",
+      "Citi Entertainment access",
+      "Balance transfer fee 3% (first 4 months) then 5%"
+    ],
+    "apply_url": "https://www.citi.com/credit-cards/citi-diamond-preferred-credit-card",
+    "welcome_bonus": "",
+    "link_status": "✓ Working",
+    "credit_score_required": "good",
+    "tags": [
+      "no_ftf"
+    ]
+  },
+  {
+    "id": "petal-2-visa",
+    "name": "Petal 2 Visa",
+    "issuer": "Petal",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "No credit check required",
+      "No minimum credit score",
+      "Reports to all 3 bureaus",
+      "Quick approval",
+      "$200-$300 credit limit"
+    ],
+    "apply_url": "https://www.google.com/search?q=Petal%202%20Visa%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.petalcard.com/",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "credit-one-bank-platinum-visa",
+    "name": "Credit One Bank Platinum Visa",
+    "issuer": "Credit One Bank",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 99,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1.5
+    },
+    "key_benefits": [
+      "No security deposit",
+      "Builds credit",
+      "Cash back rewards increase as you pay on time",
+      "Reports to all 3 bureaus"
+    ],
+    "apply_url": "https://www.google.com/search?q=Credit%20One%20Bank%20Platinum%20Visa%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.creditonebank.com/credit-cards/platinum-visa",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "mission-lane-visa",
+    "name": "Mission Lane Visa",
+    "issuer": "Mission Lane",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 99,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "No security deposit",
+      "Quick approval decision",
+      "Reports to all 3 bureaus",
+      "Credit line increase after 6 months",
+      "Helps build/rebuild credit"
+    ],
+    "apply_url": "https://www.google.com/search?q=Mission%20Lane%20Visa%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.missionlane.com/",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "aspire-cash-back-reward-card",
+    "name": "Aspire Cash Back Reward Card",
+    "issuer": "Celtic Bank",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 95,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Unsecured card for bad/limited credit",
+      "Pre-qualification available",
+      "Reports to all 3 bureaus",
+      "Credit limit increase opportunities"
+    ],
+    "apply_url": "https://www.google.com/search?q=Aspire%20Cash%20Back%20Reward%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.aspirecard.com/",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "catalina-by-tomo-credit-card",
+    "name": "Catalina by Tomo Credit Card",
+    "issuer": "Tomo Credit",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "No security deposit",
+      "Quick approval",
+      "Reports to all 3 bureaus",
+      "Credit limit increase potential",
+      "App-based management"
+    ],
+    "apply_url": "https://www.google.com/search?q=Catalina%20by%20Tomo%20Credit%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.tomocredit.com/",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "brinks-mastercard",
+    "name": "Brinks Mastercard",
+    "issuer": "PNCB",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 99,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Innovative fintech card",
+      "5% on top spending category",
+      "No annual fee",
+      "Linked to bank account for spending limits"
+    ],
+    "apply_url": "https://www.google.com/search?q=Brinks%20Mastercard%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.brinksmoney.com/credit-card",
+    "link_status": "No URL",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "walmart-rewards-card",
+    "name": "Walmart Rewards Card",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Amazon.com exclusive card",
+      "5% on Amazon + Whole Foods",
+      "No annual fee",
+      "Requires no Prime for basic version",
+      "Special financing on purchases"
+    ],
+    "apply_url": "https://www.google.com/search?q=Walmart%20Rewards%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.walmart.com/cp/walmart-credit-card/632402",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "paypal-cashback-mastercard",
+    "name": "PayPal Cashback Mastercard",
+    "issuer": "Synchrony Bank",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Best for Target shoppers",
+      "5% off all Target purchases",
+      "Free 2-day shipping on Target.com",
+      "Extended returns up to 30 extra days",
+      "No annual fee"
+    ],
+    "apply_url": "https://www.google.com/search?q=PayPal%20Cashback%20Mastercard%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "x1-card",
+    "name": "X1 Card",
+    "issuer": "Deserve",
+    "network": "Visa",
+    "category": "Rewards",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [
+      "Unique no-interest design",
+      "No credit check required",
+      "Reports to all 3 bureaus",
+      "Automatic credit builder feature",
+      "Linked to Chime spending account"
+    ],
+    "apply_url": "https://www.google.com/search?q=X1%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://x1creditcard.com/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "bilt-mastercard",
+    "name": "Bilt Mastercard",
+    "issuer": "Wells Fargo",
+    "network": "Mastercard",
+    "category": "Rewards",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 2,
+      "dining": 3
+    },
+    "key_benefits": [
+      "Dynamic rewards",
+      "Points increase as credit improves",
+      "No annual fee",
+      "Virtual card for instant use",
+      "No SSN required for some applicants"
+    ],
+    "apply_url": "https://www.google.com/search?q=Bilt%20Mastercard%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.biltrewards.com/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "venmo-credit-card",
+    "name": "Venmo Credit Card",
+    "issuer": "Synchrony Bank",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 3
+    },
+    "key_benefits": [
+      "Only card to earn on rent",
+      "No fee to pay rent with card",
+      "Transfer points to 14 airline/hotel partners",
+      "Bilt Rewards marketplace",
+      "No annual fee"
+    ],
+    "apply_url": "https://www.google.com/search?q=Venmo%20Credit%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://venmo.com/credit-card/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "sofi-credit-card",
+    "name": "SoFi Credit Card",
+    "issuer": "SoFi",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [
+      "Auto-adapts to your spending",
+      "Works with Venmo app",
+      "No annual fee",
+      "Instant cashback to Venmo balance",
+      "Virtual card support"
+    ],
+    "apply_url": "https://www.google.com/search?q=SoFi%20Credit%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.sofi.com/credit-card/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "walmart-rewards-card",
+    "name": "Walmart Rewards Card",
+    "issuer": "Capital One",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=Walmart%20Rewards%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.walmart.com/cp/walmart-credit-card/632402",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "paypal-cashback-mastercard",
+    "name": "PayPal Cashback Mastercard",
+    "issuer": "Synchrony Bank",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=PayPal%20Cashback%20Mastercard%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "x1-card",
+    "name": "X1 Card",
+    "issuer": "Deserve",
+    "network": "Visa",
+    "category": "Rewards",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=X1%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://x1creditcard.com/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "bilt-mastercard",
+    "name": "Bilt Mastercard",
+    "issuer": "Wells Fargo",
+    "network": "Mastercard",
+    "category": "Rewards",
+    "annual_fee": 0,
+    "reward_program": "Travel Points",
+    "cpp_valuation": 0.02,
+    "multipliers": {
+      "everything_else": 1,
+      "travel": 2,
+      "dining": 3
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=Bilt%20Mastercard%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.biltrewards.com/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "venmo-credit-card",
+    "name": "Venmo Credit Card",
+    "issuer": "Synchrony Bank",
+    "network": "Visa",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 1
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=Venmo%20Credit%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://venmo.com/credit-card/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  },
+  {
+    "id": "sofi-credit-card",
+    "name": "SoFi Credit Card",
+    "issuer": "SoFi",
+    "network": "Mastercard",
+    "category": "Cash Back",
+    "annual_fee": 0,
+    "reward_program": "Cash Back",
+    "cpp_valuation": 0.01,
+    "multipliers": {
+      "everything_else": 2
+    },
+    "key_benefits": [],
+    "apply_url": "https://www.google.com/search?q=SoFi%20Credit%20Card%20credit%20card%20apply%20official",
+    "welcome_bonus": "https://www.sofi.com/credit-card/",
+    "link_status": "",
+    "credit_score_required": "good",
+    "tags": []
+  }
+]
